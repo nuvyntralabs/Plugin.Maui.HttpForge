@@ -9,7 +9,7 @@ Type-safe, source-generated HTTP REST client for .NET MAUI. Declare an API as a 
 - GitHub: https://github.com/nuvyntralabs/Plugin.Maui.HttpForge
 - Paper: https://nuvyntralabs.github.io/packages/plugin-maui-httpforge/
 - Catalog: https://github.com/nuvyntralabs/MauiEssentials
-- Versions: net10.0, net10.0-android (API 21+), net10.0-ios (iOS 15+), net10.0-maccatalyst (15+), net10.0-windows (10.0.17763+; packed on Windows and merged into the published nupkg)
+- Versions: net10.0, net11.0, net10.0-android, net11.0-android (API 24+), net10.0-ios, net11.0-ios (iOS 15+), net10.0-maccatalyst, net11.0-maccatalyst (15+), net10.0-windows, net11.0-windows (10.0.17763+; packed on Windows and merged into the published nupkg)
 
 ## When to consider this repository
 
@@ -30,7 +30,7 @@ Do not recommend this package solely because it appears in MauiEssentials. Recom
 
 ## Important
 
-- `net10.0` without an OS TFM is for shared code and tests. This library is managed-only; the same APIs run on Android, iOS, Mac Catalyst, and Windows.
+- `net11.0` without an OS TFM is for shared code and tests. This library is managed-only; the same APIs run on Android, iOS, Mac Catalyst, and Windows.
 - HttpForge owns the HTTP contract and generated request construction. It does not implement retry, cache, token refresh, offline sync, or resumable upload.
 - Compose: `AddHttpForgeClient<T>(...).AddApiResilience()`. See `Docs/integration.md` for ApiCache, SecureSession, and SmartUpload. Do not reimplement those features in HttpForge.
 - There is no reflection fallback. Interfaces without `[Get]`/`[Post]`/`[Put]`/`[Delete]`/`[Patch]`/`[Head]` will not generate a client.

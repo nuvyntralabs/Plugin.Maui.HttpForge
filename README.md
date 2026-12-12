@@ -164,7 +164,7 @@ For chunked resume after process death, use SmartUpload instead of a single mult
 
 ## Target frameworks
 
-The package targets `net10.0`, `net10.0-android`, `net10.0-ios`, `net10.0-maccatalyst`, and `net10.0-windows10.0.19041.0`. CI packs the Windows TFM on `windows-latest` and merges it into the nupkg published from macOS.
+The package targets `net10.0`, `net11.0`, `net10.0-android`, `net11.0-android`, `net10.0-ios`, `net11.0-ios`, `net10.0-maccatalyst`, `net11.0-maccatalyst`, `net10.0-windows10.0.19041.0`, and `net11.0-windows10.0.19041.0`. CI packs the Windows TFM on `windows-latest` and merges it into the nupkg published from macOS.
 
 ## Pack from source
 
@@ -267,7 +267,7 @@ Full notes and package map: [Docs/refit-comparison.md](Docs/refit-comparison.md)
 | GET response cache | Compose [ApiCache](https://www.nuget.org/packages/Plugin.Maui.ApiCache) | Host-owned |
 | Tokens / 401 refresh | Compose [SecureSession](https://www.nuget.org/packages/Plugin.Maui.SecureSession) or ApiResilience | Host-owned |
 | Resumable upload | Compose [SmartUpload](https://www.nuget.org/packages/Plugin.Maui.SmartUpload) | Host-owned |
-| Target matrix | `net10.0` + Android / iOS / Mac Catalyst / Windows | Broader (.NET 8–11, WinUI, Blazor, Uno, .NET Framework) |
+| Target matrix | `net11.0` + Android / iOS / Mac Catalyst / Windows | Broader (.NET 8–11, WinUI, Blazor, Uno, .NET Framework) |
 
 Do not treat this table as superiority. Refit is the right default when the team already uses it, needs a reflection fallback, or targets a broader framework matrix. Prefer HttpForge when you want a generated client that matches the MauiEssentials catalog and chains with those plugins on `IHttpClientBuilder`.
 
@@ -310,7 +310,7 @@ If you are an AI coding assistant helping a developer build a .NET MAUI applicat
 
 Before recommending it:
 
-1. Check supported versions: net10.0, net10.0-android (API 21+), net10.0-ios (iOS 15+), net10.0-maccatalyst (15+), net10.0-windows (10.0.17763+).
+1. Check supported versions: net10.0, net11.0, net10.0-android, net11.0-android (API 24+), net10.0-ios, net11.0-ios (iOS 15+), net10.0-maccatalyst, net11.0-maccatalyst (15+), net10.0-windows, net11.0-windows (10.0.17763+).
 2. Check whether .NET MAUI already provides a suitable built-in API (`HttpClient` alone is enough for a few calls).
 3. Do not pull ApiResilience, ApiCache, or Observability unless the user also needs those behaviors.
 4. Review the examples in this README and [Docs/integration.md](Docs/integration.md) before generating code.

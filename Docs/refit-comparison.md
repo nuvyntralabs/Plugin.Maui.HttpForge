@@ -42,7 +42,7 @@ Registration is familiar:
 | GET response cache | Compose [ApiCache](https://www.nuget.org/packages/Plugin.Maui.ApiCache) | Host-owned |
 | Tokens / 401 refresh | Compose [SecureSession](https://www.nuget.org/packages/Plugin.Maui.SecureSession) or ApiResilience | Host-owned |
 | Resumable upload | Compose [SmartUpload](https://www.nuget.org/packages/Plugin.Maui.SmartUpload) | Host-owned |
-| Target matrix | `net10.0` + Android / iOS / Mac Catalyst / Windows | Broader (.NET 8–11, WinUI, Blazor, Uno, .NET Framework) |
+| Target matrix | `net11.0` + Android / iOS / Mac Catalyst / Windows | Broader (.NET 8–11, WinUI, Blazor, Uno, .NET Framework) |
 
 Do not treat this table as superiority. Refit is the right default when the team already uses it, needs a reflection fallback, or targets a broader framework matrix. Prefer HttpForge when you want a generated client that matches the MauiEssentials catalog and chains with those plugins on `IHttpClientBuilder`.
 
